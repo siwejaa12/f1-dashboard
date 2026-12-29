@@ -1,0 +1,6 @@
+.f1/
+node_modules/
+.next/
+cache.db
+.env*
+__pycache__/
