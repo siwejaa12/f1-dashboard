@@ -43,19 +43,7 @@ Frontend (e.g. Vercel): root `web`, variable NEXT_PUBLIC_API_URL = your backend 
 Then set FRONTEND_URL on the backend to the Vercel URL (no trailing slash).
 Free hosts may sleep or wipe the SQLite file; it is only a cache.
 
-## 7. Make it yours before showcasing
-Read every line, then add one or two features: compare two drivers, pytest tests for the points calculation, or a track map. Add screenshots to this README.
 
-## 8. Resume (use only once it runs and is true)
-**Pit Wall, F1 Analytics Dashboard** | Next.js, TypeScript, FastAPI, SQLite
-- Built a full-stack dashboard showing standings, schedules, qualifying and race results, and news.
-- Designed a REST API with SQLite caching and stale-data fallback for external sources.
-- Visualised driver points progression across a season, including sprint points.
-
-## 9. LinkedIn
-Add it under Profile > Projects with the live link and repo. Then post a 30-60 second screen recording:
-
-> I built Pit Wall, a full-stack Formula 1 dashboard, to keep tabs on the sport and practise end-to-end development.
 > Stack: Next.js, TypeScript, FastAPI, SQLite.
 > The most interesting problem was [your real experience here].
 > Live demo: [link] | Code: [link]
